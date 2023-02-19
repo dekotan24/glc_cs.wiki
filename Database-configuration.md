@@ -9,7 +9,7 @@
 </p>
 
 <p>データベース作成<br>
-<code>create database gl default character set utf8mb4 collate utf8mb4_general_ci;</code><br>
+<code>create database gl default character set utf8mb4 collate utf8mb4_general_ci;</code><br><br>
 <code>gl</code>は、データベース名
 </p>
 
