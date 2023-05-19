@@ -59,10 +59,10 @@ Discord Connector(dcon)を入手するには、[Get dcon]ボタンを押しま�
 デフォルトレーティング設定では、ゲーム追加時のレーティングのデフォルト値を設定しますが、今のところそれによってなにか動作が変わることはありません。<br>
 <br>
 Discord RPC Application IDには、Discordの[開発者ページ](https://discord.com/developers)で作成したApplication IDを指定することで、dconで使用するApplication IDを上書きすることができます。<br>
-この際、DiscordRPCのイメージキーとして、ゲーム登録時に設定したイメージキーを使用します。<br>
+この際、Discord RPCのイメージキーとして、ゲーム登録時に設定したイメージキーを使用します。<br>
 なお、イメージキーが空欄だったり、Discord RPC Application IDが空欄の場合は、dconデフォルトのID/キーを使用します。
 
-### 棒読み連携
+### 棒読み連携タブ
 
 ![image](https://github.com/dekotan24/glc_cs/assets/27037519/8d855031-df15-4000-9975-4a6fadafd172)
 
@@ -71,7 +71,7 @@ SocketとHTTP通信が選べます。<br>
 <br>
 読み上げのタイミングチェックボックスで、読み上げを行うタイミングを指定できます。
 
-### ディレクトリ関係
+### ディレクトリ関係タブ
 
 ![image](https://github.com/dekotan24/glc_cs/assets/27037519/90365e2e-d8a4-4526-b211-8c28d53d28c1)
 
