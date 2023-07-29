@@ -26,7 +26,7 @@
 ## 登録したゲームの編集
 ランチャー画面の[編集]ボタンを押します。
 
-![image](https://github.com/dekotan24/glc_cs/assets/27037519/17615f80-70bc-4970-b8bb-5962836aa15d)
+![image](https://github.com/dekotan24/glc_cs/assets/27037519/6df90199-018c-4eee-87f7-abec9b263786)
 
 エディタが起動するので、変更したい項目を変更します。<br>
 [適用]ボタンを押すと、内容が反映されます。<br>
