@@ -1,5 +1,8 @@
 <h2>MySQL</h2>
 
+<p>導入手順動画</p>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Os4NYFwLiVI?si=DHRAep5pq_iKO0lp" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+<br><br>
 <p><b>MySQLのインストール（すでにインストールされている場合は不要）</b><br>
 <code>sudo apt install mysql-server</code>
 </p>
